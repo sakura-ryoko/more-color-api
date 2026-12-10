@@ -133,17 +133,21 @@ public class MoreColorConfigHandler implements IConfigDispatch
 
         // Some of these are possibly in use; but remove them later if they are.
         config.COLORS = new ArrayList<>();
+        config.COLORS.add(new MoreColorNode("almond", "#EED9C4"));
+        config.COLORS.add(new MoreColorNode("azure_blue", "#2EB4E6", List.of("azure")));
         config.COLORS.add(new MoreColorNode("aztec_gold", "#C39953"));
         config.COLORS.add(new MoreColorNode("bluetiful", "#3C69E7", List.of("blue2")));
-        config.COLORS.add(new MoreColorNode("brown", "#632C04"));
+        config.COLORS.add(new MoreColorNode("brown", "#AF593E"));
         config.COLORS.add(new MoreColorNode("burnt_orange", "#FF7034", List.of("orange2")));
         config.COLORS.add(new MoreColorNode("canary", "#FFFF99", List.of("yellow2")));
         config.COLORS.add(new MoreColorNode("cool_mint", "#DDEBEC"));
         config.COLORS.add(new MoreColorNode("copper", "#DA8A67"));
         config.COLORS.add(new MoreColorNode("cotton_candy", "#FFB7D5"));
         config.COLORS.add(new MoreColorNode("cyan", "#2D7C9D"));
+        config.COLORS.add(new MoreColorNode("dandelion", "#FED85D"));
         config.COLORS.add(new MoreColorNode("dark_brown", "#421F05"));
         config.COLORS.add(new MoreColorNode("dark_pink", "#DE8BB4"));
+        config.COLORS.add(new MoreColorNode("hot_magenta", "#FF00CC"));
         config.COLORS.add(new MoreColorNode("lavender", "#BF8FCC"));
         config.COLORS.add(new MoreColorNode("light_blue", "#82ACE7"));
         config.COLORS.add(new MoreColorNode("light_brown", "#7A4621"));
@@ -152,6 +156,7 @@ public class MoreColorConfigHandler implements IConfigDispatch
         config.COLORS.add(new MoreColorNode("lime", "#76C610"));
         config.COLORS.add(new MoreColorNode("magenta", "#CB69C5"));
         config.COLORS.add(new MoreColorNode("maroon", "#C32148"));
+        config.COLORS.add(new MoreColorNode("mulberry", "#AF1F65"));
         config.COLORS.add(new MoreColorNode("orange","#E69E34"));
         config.COLORS.add(new MoreColorNode("pink","#EDA7CB"));
         config.COLORS.add(new MoreColorNode("pacific_blue", "#009DC4"));
@@ -159,6 +164,7 @@ public class MoreColorConfigHandler implements IConfigDispatch
         config.COLORS.add(new MoreColorNode("plum", "#843179"));
         config.COLORS.add(new MoreColorNode("powder_blue", "#C0D5F0"));
         config.COLORS.add(new MoreColorNode("purple", "#A453CE"));
+        config.COLORS.add(new MoreColorNode("rose", "#D96CBE"));
         config.COLORS.add(new MoreColorNode("royal_purple", "#6B3FA0"));
         config.COLORS.add(new MoreColorNode("salmon", "#FF91A4", List.of("pink_salmon")));
         config.COLORS.add(new MoreColorNode("scarlet", "#FD0E35"));
@@ -169,7 +175,8 @@ public class MoreColorConfigHandler implements IConfigDispatch
         config.COLORS.add(new MoreColorNode("tickle_me_pink", "#FC80A5"));
         config.COLORS.add(new MoreColorNode("timberwolf", "#D9D6CF"));
         config.COLORS.add(new MoreColorNode("ultramarine_blue", "#3F26BF", List.of("ultramarine")));
-        
+        config.COLORS.add(new MoreColorNode("wisteria", "#C9A0DC"));
+
         return config;
     }
 
